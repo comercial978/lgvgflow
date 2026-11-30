@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-11-28T02:20:38.855Z",
+  "updatedAt": "2026-11-30T23:48:24.221Z",
   "source": "Banco Central do Brasil",
   "items": [
+    {
+      "category": "Expectativas de mercado",
+      "source": "Relatório Focus - Banco Central do Brasil",
+      "title": "BC - Focus - Relatório de Mercado - 27/11/2026",
+      "publishedAt": "2026-11-27T00:00:00-03:00",
+      "summary": "O Relatório Focus resume as estatísticas calculadas considerando as expectativas de mercado coletadas até a sexta-feira anterior à sua divulgação. Ele é divulgado toda segunda-feira. O relatório traz a evolução gráfica...",
+      "url": "https://www.bcb.gov.br/publicacoes/focus/27112026"
+    },
     {
       "category": "Banco Central",
       "source": "Banco Central do Brasil",
@@ -81,14 +89,6 @@
       "publishedAt": "2026-11-03T15:59:43-03:00",
       "summary": "​O Banco Central do Brasil (BC) colocou em consulta pública, em 23 de outubro, proposta de resolução conjunta estabelecendo critérios para a distribuição de produtos de captação financeira a serem observados pelas...",
       "url": "https://www.bcb.gov.br/detalhenoticia/21308/noticia"
-    },
-    {
-      "category": "Expectativas de mercado",
-      "source": "Relatório Focus - Banco Central do Brasil",
-      "title": "BC - Focus - Relatório de Mercado - 30/10/2026",
-      "publishedAt": "2026-10-30T00:00:00-03:00",
-      "summary": "O Relatório Focus resume as estatísticas calculadas considerando as expectativas de mercado coletadas até a sexta-feira anterior à sua divulgação. Ele é divulgado toda segunda-feira. O relatório traz a evolução gráfica...",
-      "url": "https://www.bcb.gov.br/publicacoes/focus/30102026"
     },
     {
       "category": "Banco Central",
