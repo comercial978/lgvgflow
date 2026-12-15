@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:50:29.612Z",
+  "updatedAt": "2026-12-15T08:06:00.061Z",
   "source": "Banco Central do Brasil",
   "items": [
     {
@@ -9,6 +9,14 @@
       "publishedAt": "2026-12-11T13:19:01-03:00",
       "summary": "​O Banco Central (BC) disponibiliza informações sobre as instituições que prestam serviços relacionados a ativos virtuais no país e que estão em processo de autorização ou comunicação junto à Autarquia. A iniciativa...",
       "url": "https://www.bcb.gov.br//detalhenoticia/21358/noticia"
+    },
+    {
+      "category": "Expectativas de mercado",
+      "source": "Relatório Focus - Banco Central do Brasil",
+      "title": "BC - Focus - Relatório de Mercado - 11/12/2026",
+      "publishedAt": "2026-12-11T00:00:00-03:00",
+      "summary": "O Relatório Focus resume as estatísticas calculadas considerando as expectativas de mercado coletadas até a sexta-feira anterior à sua divulgação. Ele é divulgado toda segunda-feira. O relatório traz a evolução gráfica...",
+      "url": "https://www.bcb.gov.br//publicacoes/focus/11122026"
     },
     {
       "category": "Expectativas de mercado",
@@ -65,14 +73,6 @@
       "publishedAt": "2026-11-16T07:46:11-03:00",
       "summary": "Ao completar seis anos de funcionamento nesta segunda-feira (16/11), o Pix​ consolida sua posição como uma Infraestrutura Pública Digital (IPD) indispensável para a economia, o comércio de varejo e a cidadania...",
       "url": "https://www.bcb.gov.br//detalhenoticia/21320/noticia"
-    },
-    {
-      "category": "Expectativas de mercado",
-      "source": "Relatório Focus - Banco Central do Brasil",
-      "title": "BC - Focus - Relatório de Mercado - 13/11/2026",
-      "publishedAt": "2026-11-13T00:00:00-03:00",
-      "summary": "O Relatório Focus resume as estatísticas calculadas considerando as expectativas de mercado coletadas até a sexta-feira anterior à sua divulgação. Ele é divulgado toda segunda-feira. O relatório traz a evolução gráfica...",
-      "url": "https://www.bcb.gov.br//publicacoes/focus/13112026"
     },
     {
       "category": "Banco Central",
