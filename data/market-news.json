@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-18T16:32:42.184Z",
+  "updatedAt": "2026-12-18T20:53:09.305Z",
   "source": "Banco Central do Brasil",
   "items": [
+    {
+      "category": "Banco Central",
+      "source": "Banco Central do Brasil",
+      "title": "Banco Central e APPA firmam parceria para implantação do novo Museu de Valores",
+      "publishedAt": "2026-12-18T16:39:02-03:00",
+      "summary": "O Banco Central do Brasil e a Associação Pró-Cultura e Promoção das Artes (APPA) firmaram parceria para a implantação do projeto museográfico do novo Museu de Valores do BC, em Brasília. A cerimônia de assinatura do...",
+      "url": "https://www.bcb.gov.br//detalhenoticia/21368/noticia"
+    },
     {
       "category": "Banco Central",
       "source": "Banco Central do Brasil",
@@ -89,14 +97,6 @@
       "publishedAt": "2026-11-05T11:51:03-03:00",
       "summary": "​O Banco Central (BC) aprovou três novas regras para ampliar a proteção dos consumidores nas relações de crédito. As medidas reforçam as responsabilidades das instituições na oferta e na concessão de empréstimos e...",
       "url": "https://www.bcb.gov.br//detalhenoticia/21310/noticia"
-    },
-    {
-      "category": "Banco Central",
-      "source": "Banco Central do Brasil",
-      "title": "Consulta propõe mais transparência e priorização do interesse do cliente na distribuição de produtos de captação",
-      "publishedAt": "2026-11-03T15:59:43-03:00",
-      "summary": "​O Banco Central do Brasil (BC) colocou em consulta pública, em 23 de outubro, proposta de resolução conjunta estabelecendo critérios para a distribuição de produtos de captação financeira a serem observados pelas...",
-      "url": "https://www.bcb.gov.br//detalhenoticia/21308/noticia"
     }
   ]
 }
