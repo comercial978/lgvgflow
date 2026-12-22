@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-22T01:58:05.598Z",
+  "updatedAt": "2026-12-22T17:46:01.868Z",
   "source": "Banco Central do Brasil",
   "items": [
+    {
+      "category": "Banco Central",
+      "source": "Banco Central do Brasil",
+      "title": "BC tem nova página de cotação de moedas",
+      "publishedAt": "2026-12-22T14:37:37-03:00",
+      "summary": "​A página de cotação de moedas do Banco Central (BC) mudou. Confira aqui ​. Por enquanto, apenas a interface foi alterada, sendo mantido o endereço para baixar o boletim de moedas. “É importante os usuários ficarem...",
+      "url": "https://www.bcb.gov.br//detalhenoticia/21370/noticia"
+    },
     {
       "category": "Banco Central",
       "source": "Banco Central do Brasil",
@@ -89,14 +97,6 @@
       "publishedAt": "2026-11-10T10:54:49-03:00",
       "summary": "O Conselho Monetário Nacional (CMN) e o Banco Central (BC) aprovaram, no último dia 22/10, novas regras para os contratos de parceria no Open Finance e mudanças voltadas a facilitar o compartilhamento de dados por...",
       "url": "https://www.bcb.gov.br//detalhenoticia/21313/noticia"
-    },
-    {
-      "category": "Banco Central",
-      "source": "Banco Central do Brasil",
-      "title": "BC reforça proteção ao consumidor com novas regras para oferta e contratação de crédito",
-      "publishedAt": "2026-11-05T11:51:03-03:00",
-      "summary": "​O Banco Central (BC) aprovou três novas regras para ampliar a proteção dos consumidores nas relações de crédito. As medidas reforçam as responsabilidades das instituições na oferta e na concessão de empréstimos e...",
-      "url": "https://www.bcb.gov.br//detalhenoticia/21310/noticia"
     }
   ]
 }
