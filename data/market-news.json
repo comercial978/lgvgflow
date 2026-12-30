@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-30T00:59:30.355Z",
+  "updatedAt": "2026-12-30T18:10:14.187Z",
   "source": "Banco Central do Brasil",
   "items": [
+    {
+      "category": "Banco Central",
+      "source": "Banco Central do Brasil",
+      "title": "Banco Central abre concurso com 150 vagas e adota medida para ampliar participação feminina",
+      "publishedAt": "2026-12-30T10:22:45-03:00",
+      "summary": "O Banco Central (BC) anunciou a realização de um novo concurso público com 150 vagas, além da formação de cadastro de reserva. São 100 oportunidades para Auditor, cargo que exige nível superior em qualquer área de...",
+      "url": "https://www.bcb.gov.br//detalhenoticia/21379/noticia"
+    },
     {
       "category": "Expectativas de mercado",
       "source": "Relatório Focus - Banco Central do Brasil",
@@ -89,14 +97,6 @@
       "publishedAt": "2026-11-16T07:46:11-03:00",
       "summary": "Ao completar seis anos de funcionamento nesta segunda-feira (16/11), o Pix​ consolida sua posição como uma Infraestrutura Pública Digital (IPD) indispensável para a economia, o comércio de varejo e a cidadania...",
       "url": "https://www.bcb.gov.br//detalhenoticia/21320/noticia"
-    },
-    {
-      "category": "Banco Central",
-      "source": "Banco Central do Brasil",
-      "title": "Novas regras reforçam segurança e ampliam uso do Open Finance por clientes pessoas jurídicas",
-      "publishedAt": "2026-11-10T10:54:49-03:00",
-      "summary": "O Conselho Monetário Nacional (CMN) e o Banco Central (BC) aprovaram, no último dia 22/10, novas regras para os contratos de parceria no Open Finance e mudanças voltadas a facilitar o compartilhamento de dados por...",
-      "url": "https://www.bcb.gov.br//detalhenoticia/21313/noticia"
     }
   ]
 }
